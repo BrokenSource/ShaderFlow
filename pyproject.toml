@@ -12,7 +12,7 @@ dependencies = [
     "glcontext",
     "glfw",
     "imgui-bundle",
-    "moderngl",
+    "moderngl<6",
     "numpy-quaternion",
     "numpy",
     "parsenaut",
